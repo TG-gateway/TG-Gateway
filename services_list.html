@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - TG Gateway</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .category-hero {
+            background: var(--grad-maroon);
+            padding: 6rem 0;
+            text-align: center;
+            color: white;
+            margin-bottom: 4rem;
+        }
+        .category-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.1rem;
+        }
+        .services-list-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto 6rem auto;
+            padding: 0 2rem;
+        }
+        .service-action-card {
+            background: white;
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--clr-border);
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+            transition: var(--transition);
+        }
+        .service-action-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-md);
+        }
+        .action-icon {
+            font-size: 2.5rem;
+            color: #800000;
+            background: #fff5f5;
+            width: 70px;
+            height: 70px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 12px;
+            flex-shrink: 0;
+        }
+        .action-content {
+            flex-grow: 1;
+        }
+        .action-content h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+            color: var(--clr-text);
+        }
+        .action-content p {
+            font-size: 0.95rem;
+            color: var(--clr-text-muted);
+            margin-bottom: 1.5rem;
+        }
+        .btn-apply {
+            background: var(--grad-gold);
+            color: #1a1a1a;
+            border: none;
+            padding: 0.75rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .btn-apply:hover {
+            transform: scale(1.05);
+            background: var(--grad-gold-hover);
+        }
+        .btn-group {
+            display: flex;
+            gap: 0.75rem;
+            flex-wrap: wrap;
+            margin-top: 0.5rem;
+        }
+        .btn-group .btn-apply {
+            padding: 0.6rem 1rem;
+            font-size: 0.85rem;
+        }
+        .no-services {
+            text-align: center;
+            padding: 4rem;
+            grid-column: 1 / -1;
+            font-size: 1.25rem;
+            color: var(--clr-text-muted);
+        }
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <!-- New Header Component -->
+        <header class="digital-header">
+            <div class="header-content">
+                <div class="brand" onclick="location.href='index.html'" style="cursor: pointer;">
+                    <div class="brand-logo-container">
+                        <img src="logo (2).png" alt="TG Gateway Emblem" class="brand-icon">
+                    </div>
+                    <div class="brand-text">
+                        <h1 class="brand-title">TG GATEWAY</h1>
+                        <p class="brand-subtitle">COMPREHENSIVE ONLINE SERVICES PORTAL</p>
+                    </div>
+                </div>
+                
+                <div class="header-right">
+                    <button class="btn-maroon" onclick="location.href='index.html'">View Home</button>
+                    <button class="btn-maroon" id="feedback-trigger" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: white;">Feedback</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Bar -->
+        <nav class="maroon-nav">
+            <div class="nav-container">
+                <ul class="nav-list">
+                    <li class="active"><a href="index.html"><i class="ph-fill ph-house"></i> Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="#" id="categories-toggle">Categories <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services_list.html?cat=education"><i class="ph ph-graduation-cap"></i> Education</a></li>
+                            <li><a href="services_list.html?cat=income_tax"><i class="ph ph-bank"></i> Income Tax</a></li>
+                            <li><a href="services_list.html?cat=municipal"><i class="ph ph-buildings"></i> Municipal</a></li>
+                            <li><a href="services_list.html?cat=land_records"><i class="ph ph-map-trifold"></i> Land Records</a></li>
+                            <li><a href="services_list.html?cat=registrations"><i class="ph ph-stamp"></i> Registrations</a></li>
+                            <li><a href="services_list.html?cat=aadhaar"><i class="ph ph-user-focus"></i> Aadhaar</a></li>
+                            <li><a href="services_list.html?cat=scholarships"><i class="ph ph-student"></i> Scholarships</a></li>
+                            <li><a href="services_list.html?cat=residentials"><i class="ph ph-house-simple"></i> Residentials</a></li>
+                            <li><a href="services_list.html?cat=transport"><i class="ph ph-bus"></i> Transport</a></li>
+                            <li><a href="services_list.html?cat=electricity"><i class="ph ph-lightning"></i> Electricity</a></li>
+                            <li><a href="services_list.html?cat=agriculture"><i class="ph ph-plant"></i> Agriculture</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="support-trigger"><i class="ph ph-question"></i> Support</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <section class="category-hero">
+            <h1 id="categoryDisplay" class="category-title">All Services</h1>
+            <p id="categoryCount" style="margin-top: 1rem; opacity: 0.8; font-weight: 500;">Loading services...</p>
+        </section>
+
+        <main class="services-list-grid" id="servicesGrid">
+            <!-- Dynamic services will load here -->
+        </main>
+
+        <!-- New Professional Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo (2).png" alt="" class="footer-logo" style="height: 4rem; width: auto; margin-bottom: 1.5rem; opacity: 0.9;">
+                    <h2>TG Gateway</h2>
+                    <p>The official digital gateway to government services of Telangana. Built for efficiency, transparency, and citizen-first delivery.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Department links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://chfw.telangana.gov.in/" target="_blank">Health & Family Welfare</a></li>
+                        <li><a href="https://schooledu.telangana.gov.in/SCHOOLEDUCATION/" target="_blank">School Education</a></li>
+                        <li><a href="https://ccla.telangana.gov.in/" target="_blank">Revenue Department</a></li>
+                        <li><a href="https://transport.telangana.gov.in/" target="_blank">Transport Authority</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services_list.html?cat=land_records">Land Records Retrieval</a></li>
+                        <li><a href="services_list.html?cat=electricity">Bill Payments</a></li>
+                        <li><a href="services_list.html?cat=residentials">Welfare Applications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Help & Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="support-trigger"><i class="ph ph-headphones"></i> Help Desk</a></li>
+                        <li><a href="#" id="faq-trigger"><i class="ph ph-info"></i> FAQs</a></li>
+                        <li><a href="#" class="support-trigger"><i class="ph ph-envelope-simple"></i> tggateway7@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a> | 
+                    <a href="#">Terms of Service</a> | 
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Support Modal -->
+    <div class="support-modal-overlay" id="supportModal">
+        <div class="support-modal">
+            <span class="support-close" id="closeSupport">&times;</span>
+            <div class="support-icon-large">
+                <i class="ph-fill ph-headset"></i>
+            </div>
+            <h2>Help & Support</h2>
+            <p>Have questions or need assistance with government services? Our support team is here to help you.</p>
+            
+            <div class="support-email-box">
+                <span id="supportEmail">tggateway7@gmail.com</span>
+                <button class="btn-copy-email" id="copyEmailBtn">Copy Email</button>
+            </div>
+
+            <div class="support-footer-note">
+                <p>Support Hours: Mon - Sat (10:00 AM - 6:00 PM)</p>
+                <p style="margin-top: 5px; font-weight: 600;">TG Gateway Citizen Care</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal -->
+    <div class="support-modal-overlay" id="faqModal">
+        <div class="support-modal" style="max-width: 600px; text-align: left; padding: 2.5rem;">
+            <span class="support-close" id="closeFaq">&times;</span>
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+                <div class="support-icon-large" style="margin: 0; width: 50px; height: 50px; font-size: 1.5rem;">
+                    <i class="ph-fill ph-info"></i>
+                </div>
+                <h2 style="margin: 0;">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="faq-list">
+                <div style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--clr-border);">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">How do I track my service application?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">You can track your application status directly through the respective department's official portal. Search for the tracking service using our central search bar, or navigate to the relevant category.</p>
+                </div>
+                <div style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--clr-border);">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">Is TG Sahayak a real person?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">No, TG Sahayak is an AI-powered conversational assistant designed to quickly read your requests and guide you directly to the correct government service links 24/7 without making you hunt through menus.</p>
+                </div>
+                <div style="margin-bottom: 1.25rem;">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">Can I pay my bills securely here?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">Yes! We provide immediate, verified links to the official payment gateways for Electricity (TGSPDCL/TGNPDCL), Water, and Municipal Property Taxes. Always verify the URL begins with `.gov.in` before payment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div class="feedback-modal-overlay" id="feedbackModal">
+        <div class="feedback-modal">
+            <span class="support-close" id="closeFeedback">&times;</span>
+            
+            <div id="feedbackFormContent">
+                <h2 style="margin-bottom: 0.5rem;">Your Feedback Matters</h2>
+                <p>Help us improve TG Gateway for the citizens of Telangana.</p>
+
+                <div class="sentiment-picker">
+                    <span class="sentiment-emoji" data-sentiment="poor" title="Dissatisfied">😞</span>
+                    <span class="sentiment-emoji" data-sentiment="neutral" title="Neutral">😐</span>
+                    <span class="sentiment-emoji" data-sentiment="excellent" title="Satisfied">😃</span>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Category</label>
+                    <select class="feedback-select" id="feedbackCategory">
+                        <option value="suggestion">General Suggestion</option>
+                        <option value="bug">Report a Bug</option>
+                        <option value="praise">Praise / Compliment</option>
+                        <option value="service">Service Issue</option>
+                    </select>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Your Message</label>
+                    <textarea class="feedback-textarea" id="feedbackMessage" placeholder="Tell us what's on your mind..."></textarea>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Email (Optional)</label>
+                    <input type="email" class="feedback-input" id="feedbackEmail" placeholder="your@email.com">
+                </div>
+
+                <button class="btn-submit-feedback" id="submitFeedbackBtn">Submit Feedback</button>
+            </div>
+
+            <!-- Success State -->
+            <div class="feedback-success" id="feedbackSuccess">
+                <div class="success-icon">
+                    <i class="ph-fill ph-check-circle"></i>
+                </div>
+                <h2>Thank You!</h2>
+                <p>Your feedback has been submitted successfully. We appreciate your contribution to making TG Gateway better.</p>
+                <button class="btn-maroon" style="margin-top: 1.5rem;" onclick="document.getElementById('feedbackModal').classList.remove('active')">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', async () => {
+            const params = new URLSearchParams(window.location.search);
+            const category = params.get('cat');
+            
+            if (!category) {
+                window.location.href = 'index.html';
+                return;
+            }
+
+            document.getElementById('categoryDisplay').textContent = category.charAt(0).toUpperCase() + category.slice(1);
+
+            try {
+                const response = await fetch('services.json');
+                const allServices = await response.json();
+                const services = allServices.filter(s => s.category === category);
+                
+                const grid = document.getElementById('servicesGrid');
+                const countText = document.getElementById('categoryCount');
+                
+                if (services.length > 0) {
+                    countText.textContent = `${services.length} services found in this category`;
+                    grid.innerHTML = services.map(s => `
+                        <div class="service-action-card">
+                            <div class="action-icon">
+                                <i class="ph ${s.icon || 'ph-app-window'}"></i>
+                            </div>
+                            <div class="action-content">
+                                <h3>${s.name}</h3>
+                                <p>${s.description}</p>
+                                ${s.links ? `<div class="btn-group">${s.links.map(l => `<button class="btn-apply" onclick="logActivity('${s.id}'); window.open('${l.url}', '_blank')">${l.label} <i class="ph ph-arrow-right"></i></button>`).join('')}</div>` : `<button class="btn-apply" onclick="logActivity('${s.id}'); window.open('${s.link}', '_blank')">View Now <i class="ph ph-arrow-right"></i></button>`}
+                            </div>
+                        </div>
+                    `).join('');
+                } else {
+                    countText.textContent = '0 services found';
+                    grid.innerHTML = '<div class="no-services">No services currently listed for this category. Check back soon.</div>';
+                }
+            } catch (err) {
+                console.error('Error fetching services:', err);
+            }
+        });
+    </script>
+</body>
+</html>

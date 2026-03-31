@@ -1,0 +1,390 @@
+[
+    {
+        "id": "e1",
+        "name": "SSC Homepage",
+        "description": "Official portal for Secondary School Certificate Board of Telangana.",
+        "category": "education",
+        "link": "https://bse.telangana.gov.in/",
+        "icon": "ph-graduation-cap"
+    },
+    {
+        "id": "e2",
+        "name": "SSC Results 2025",
+        "description": "<span class=\"highlight-box\">2026 results coming soon</span>",
+        "category": "education",
+        "link": "http://bse.telangana.gov.in/SSCRES25/",
+        "icon": "ph-certificate"
+    },
+    {
+        "id": "e3",
+        "name": "SSC Hall Tickets",
+        "description": "Download hall tickets for SSC annual exams.",
+        "category": "education",
+        "link": "https://bse.telangana.gov.in/TGHTT26/HallTicketsSel.aspx",
+        "icon": "ph-identification-card"
+    },
+    {
+        "id": "e4",
+        "name": "Intermediate Homepage",
+        "description": "Offical portal for Telangana Board of Intermediate Education.",
+        "category": "education",
+        "link": "https://www.tgbie.in/index.html",
+        "icon": "ph-book-open"
+    },
+    {
+        "id": "e5",
+        "name": "Intermediate Results",
+        "description": "<span class=\"highlight-box\">2026 results coming soon</span>",
+        "category": "education",
+        "link": "https://results.cgg.gov.in/",
+        "icon": "ph-chart-bar"
+    },
+    {
+        "id": "e6",
+        "name": "Intermediate Hall Tickets",
+        "description": "Download TGBIE Intermediate examination hall tickets.",
+        "category": "education",
+        "links": [
+            {
+                "label": "First Year",
+                "url": "https://tgbieht.cgg.gov.in/FirstYrHallTickets.do"
+            },
+            {
+                "label": "Second Year",
+                "url": "https://tgbieht.cgg.gov.in/PreviewSecondYrHallTickets.do"
+            }
+        ],
+        "icon": "ph-identification-badge"
+    },
+    {
+        "id": "e7",
+        "name": "TG EAPCET Homepage",
+        "description": "Official portal for Engineering, Agriculture and Pharmacy Common Entrance Test.",
+        "category": "education",
+        "link": "https://eapcet.tgche.ac.in/",
+        "icon": "ph-flask"
+    },
+    {
+        "id": "e8",
+        "name": "EAPCET Results",
+        "description": "<span class=\"highlight-box\">2026 results coming soon</span>",
+        "category": "education",
+        "link": "https://eapcet.tsche.ac.in/",
+        "icon": "ph-medal"
+    },
+    {
+        "id": "e9",
+        "name": "JEE Main Homepage",
+        "description": "Access Joint Entrance Examination (Main) portal by NTA.",
+        "category": "education",
+        "link": "https://jeemain.nta.nic.in/",
+        "icon": "ph-atom"
+    },
+    {
+        "id": "i1",
+        "name": "PAN New Application",
+        "description": "Apply for a new Permanent Account Number (PAN) via NSDL/UTIITSL.",
+        "category": "income_tax",
+        "link": "https://onlineservices.proteantech.in/paam/endUserRegisterContact.html",
+        "icon": "ph-identification-card"
+    },
+    {
+        "id": "i2",
+        "name": "PAN Status Tracking",
+        "description": "Track the status of your PAN application or correction request.",
+        "category": "income_tax",
+        "link": "https://tin.tin.proteantech.in/pantan/StatusTrack.html",
+        "icon": "ph-magnifying-glass"
+    },
+    {
+        "id": "i3",
+        "name": "Form 16 Download",
+        "description": "Get your TDS certificate issued by your employer.",
+        "category": "income_tax",
+        "link": "https://www.tdscpc.gov.in/app/login.xhtml?usr=Tpy",
+        "icon": "ph-file-pdf"
+    },
+    {
+        "id": "i4",
+        "name": "ITR Receipts & Status",
+        "description": "Download Income Tax Return receipts and track e-filing status.",
+        "category": "income_tax",
+        "link": "https://eportal.incometax.gov.in/iec/foservices/#/login",
+        "icon": "ph-receipt"
+    },
+    {
+        "id": "i5",
+        "name": "Income Tax Forms",
+        "description": "Download various ITR forms for different assessment years.",
+        "category": "income_tax",
+        "link": "https://eportal.incometax.gov.in/iec/foservices/#/login",
+        "icon": "ph-folders"
+    },
+    {
+        "id": "i6",
+        "name": "Form 26AS (Tax Credit)",
+        "description": "View tax credit statement for TDS, TCS, and advanced tax payments.",
+        "category": "income_tax",
+        "link": "https://www.incometaxindia.gov.in/tax-services/online-26as-e-filing-website",
+        "icon": "ph-credit-card"
+    },
+    {
+        "id": "i7",
+        "name": "Instant PAN Download",
+        "description": "Download e-PAN instantly using Aadhaar e-KYC.",
+        "category": "income_tax",
+        "link": "https://eportal.incometax.gov.in/iec/foservices/#/pre-login/instant-e-pan",
+        "icon": "ph-download-simple"
+    },
+    {
+        "id": "i8",
+        "name": "REFUND Status",
+        "description": "Check status of Income Tax refunds issued by the department.",
+        "category": "income_tax",
+        "links": [
+            { "label": "View Now", "url": "https://eportal.incometax.gov.in/iec/foservices/#/login" },
+            { "label": "GUIDE", "url": "https://www.incometax.gov.in/iec/foportal/help/refund_status_user_manual" }
+        ],
+        "icon": "ph-currency-circle-dollar"
+    },
+    {
+        "id": "m1",
+        "name": "Property Tax Payment",
+        "description": "Pay GHMC or municipality property tax and download receipts.",
+        "category": "municipal",
+        "link": "https://onlinepayments.ghmc.gov.in/",
+        "icon": "ph-house-line"
+    },
+    {
+        "id": "m2",
+        "name": "Birth Certificate",
+        "description": "Apply for or download digital birth certificates from local body records.",
+        "category": "municipal",
+        "link": "https://bnd.ghmc.gov.in/Birth_Certificate.aspx",
+        "icon": "ph-baby"
+    },
+    {
+        "id": "m3",
+        "name": "Death Certificate",
+        "description": "Apply for or download death certificates from GHMC/municipality.",
+        "category": "municipal",
+        "link": "https://bnd.ghmc.gov.in/Death_Certificate.aspx",
+        "icon": "ph-file-text"
+    },
+    {
+        "id": "m4",
+        "name": "Building Permission (TG-bPASS)",
+        "description": "Apply for building permissions and layout approvals online.",
+        "category": "municipal",
+        "link": "https://tgbpass.telangana.gov.in/",
+        "icon": "ph-buildings"
+    },
+    {
+        "id": "m5",
+        "name": "Grievance Redressal",
+        "description": "Register complaints related to municipal services and track resolution.",
+        "category": "municipal",
+        "link": "https://igs.ghmc.gov.in/operator/send_otp_mobile",
+        "icon": "ph-megaphone"
+    },
+    {
+        "id": "l1",
+        "name": "BHU BHARATHI PORTAL",
+        "description": "Unified portal for all land services including Record of Rights, EC, Registration, Pattadar Passbook, and Market Value Search.",
+        "category": "land_records",
+        "link": "https://bhubharati.telangana.gov.in/knowLandStatus",
+        "icon": "ph-map-trifold"
+    },
+    {
+        "id": "l2",
+        "name": "REGISTRATIONS AND STAMPS DEPARTMENT",
+        "description": "Official portal for property registration, chit funds, and marriage registrations in Telangana.",
+        "category": "registrations",
+        "link": "https://registration.telangana.gov.in/index.html",
+        "icon": "ph-stamp"
+    },
+    {
+        "id": "l3",
+        "name": "Encumbrance Search (EC)",
+        "description": "Search for Encumbrance Certificate for any property registered at SRO in Telangana.",
+        "category": "registrations",
+        "link": "https://registration.telangana.gov.in/EncumbranceSearch.htm#!",
+        "icon": "ph-magnifying-glass"
+    },
+    {
+        "id": "l4",
+        "name": "Market Value Search",
+        "description": "Search for market value of agriculture and non-agriculture properties in Telangana.",
+        "category": "registrations",
+        "link": "https://registration.telangana.gov.in/UnitRateMV/getDistrictList.htm",
+        "icon": "ph-chart-line-up"
+    },
+    {
+        "id": "r1",
+        "name": "Marriage Registration",
+        "description": "Online application and slot booking for marriage registration in Telangana.",
+        "category": "registrations",
+        "link": "https://registration.telangana.gov.in/marriageRegistration.htm",
+        "icon": "ph-heart"
+    },
+    {
+        "id": "r2",
+        "name": "Society & Firm Registration",
+        "description": "Register and manage partnership firms and societies online.",
+        "category": "registrations",
+        "link": "https://registration.telangana.gov.in/firmRegistration.htm",
+        "icon": "ph-users-three"
+    },
+    {
+        "id": "a1",
+        "name": "Download Aadhaar",
+        "description": "Download your latest e-Aadhaar from the official UIDAI portal.",
+        "category": "aadhaar",
+        "link": "https://myaadhaar.uidai.gov.in/genricDownloadAadhaar/en",
+        "icon": "ph-user-focus"
+    },
+    {
+        "id": "a2",
+        "name": "Address Update",
+        "description": "Update residential address details in Aadhaar card online.",
+        "category": "aadhaar",
+        "link": "https://tathya.uidai.gov.in/access/login?role=resident",
+        "icon": "ph-map-pin-line"
+    },
+    {
+        "id": "a3",
+        "name": "Generate Virtual ID (VID)",
+        "description": "Create a temporary VID for Aadhaar authentication without sharing Aadhaar number.",
+        "category": "aadhaar",
+        "link": "https://myaadhaar.uidai.gov.in/genericGenerateOrRetriveVID/en",
+        "icon": "ph-shield-check"
+    },
+    {
+        "id": "a4",
+        "name": "Order Aadhaar PVC Card",
+        "description": "Get a durable, wallet-sized PVC Aadhaar card delivered to your home.",
+        "category": "aadhaar",
+        "link": "https://tathya.uidai.gov.in/access/login?role=resident",
+        "icon": "ph-credit-card"
+    },
+    {
+        "id": "a5",
+        "name": "Book an Appointment",
+        "description": "Schedule an appointment at an Aadhaar Seva Kendra for enrollment or updates.",
+        "category": "aadhaar",
+        "link": "https://bookappointment.uidai.gov.in/",
+        "icon": "ph-calendar-check"
+    },
+    {
+        "id": "s1",
+        "name": "TG e-PASS (Reimbursements)",
+        "description": "Apply for fee reimbursement and post-metric/pre-metric scholarships.",
+        "category": "scholarships",
+        "link": "https://telanganaepass.cgg.gov.in/",
+        "icon": "ph-student"
+    },
+    {
+        "id": "s2",
+        "name": "NSP Scholarship",
+        "description": "Access National Scholarship Portal for central government schemes.",
+        "category": "scholarships",
+        "link": "https://scholarships.gov.in/",
+        "icon": "ph-bank"
+    },
+    {
+        "id": "r1",
+        "name": "Minority Residential",
+        "description": "Apply for admission into Telangana Minority Residential Schools (TMREIS).",
+        "category": "residentials",
+        "link": "https://tgmreistelangana.cgg.gov.in/home",
+        "icon": "ph-mosque"
+    },
+    {
+        "id": "r2",
+        "name": "Social Welfare (TGWR) Hostels",
+        "description": "Apply for social welfare residential hostels and schools.",
+        "category": "residentials",
+        "link": "https://tgswreis.telangana.gov.in/",
+        "icon": "ph-house-simple"
+    },
+    {
+        "id": "r3",
+        "name": "MJP Hostels (Mahatma Jyothi Baphule)",
+        "description": "BC Welfare residential schools and hostels admission portal.",
+        "category": "residentials",
+        "link": "https://ug.mjptbcwreis.net/",
+        "icon": "ph-users"
+    },
+    {
+        "id": "r4",
+        "name": "ST Welfare",
+        "description": "Department of Tribal Welfare — Hostels and Residential School information for ST students.",
+        "category": "residentials",
+        "link": "https://www.tgtwreis.tsmessguru.com/",
+        "icon": "ph-handshake"
+    },
+    {
+        "id": "t1",
+        "name": "TGSRTC Bus Pass",
+        "description": "Online application and renewal of student/general bus passes.",
+        "category": "transport",
+        "link": "https://www.tgsrtc.telangana.gov.in/bus-pass-services",
+        "icon": "ph-bus"
+    },
+    {
+        "id": "t2",
+        "name": "TGSRTC E-Tickets",
+        "description": "Book advance tickets for long-distance TGSRTC bus services.",
+        "category": "transport",
+        "link": "https://www.tgsrtc.telangana.gov.in/reservation-booking-service-home",
+        "icon": "ph-ticket"
+    },
+    {
+        "id": "t3",
+        "name": "IRCTC Railway Booking",
+        "description": "Reserve train tickets and check PNR status via official portal.",
+        "category": "transport",
+        "link": "https://www.irctc.co.in/nget/train-search",
+        "icon": "ph-train"
+    },
+    {
+        "id": "el1",
+        "name": "TGSPDCL BILL PAYMENT",
+        "description": "Pay your TG Southern Power electricity bills online securely.",
+        "category": "electricity",
+        "link": "https://tgsouthernpower.org/paybillonline",
+        "icon": "ph-lightning"
+    },
+    {
+        "id": "el2",
+        "name": "TGNPDCL Bill Payment",
+        "description": "Pay your TG Northern Power electricity bills online via the official portal.",
+        "category": "electricity",
+        "link": "https://tgnpdcl.com/Menu/OnlinePayBIll",
+        "icon": "ph-lightning"
+    },
+    {
+        "id": "ag1",
+        "name": "Rythu Bharosa",
+        "description": "Access the official Rythu Bharosa portal for investment support and farmer welfare.",
+        "category": "agriculture",
+        "link": "https://rythubharosa.telangana.gov.in/Default_Eng.aspx",
+        "icon": "ph-plant"
+    },
+    {
+        "id": "ag2",
+        "name": "Rythu Bima",
+        "description": "Information regarding the Farmers Group Life Insurance Scheme (Rythu Bima) for agricultural landowners.",
+        "category": "agriculture",
+        "link": "https://www.myscheme.gov.in/schemes/rythu-bima",
+        "icon": "ph-shield-check"
+    },
+    {
+        "id": "ag3",
+        "name": "Department of Agriculture",
+        "description": "Official portal of the Department of Agriculture, Government of Telangana.",
+        "category": "agriculture",
+        "link": "https://agri.telangana.gov.in/",
+        "icon": "ph-buildings"
+    }
+]

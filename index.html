@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TG Gateway | Telangana Services Web Portal</title>
+    <meta name="description"
+        content="One Place for Telangana Services. Access government schemes, health, education, transport, and Aadhaar services.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <!-- New Header Component -->
+        <header class="digital-header">
+            <div class="header-content">
+                <div class="brand">
+                    <div class="brand-logo-container">
+                        <img src="logo (2).png" alt="TG Gateway Emblem" class="brand-icon">
+                    </div>
+                    <div class="brand-text">
+                        <h1 class="brand-title">TG GATEWAY</h1>
+                        <p class="brand-subtitle">COMPREHENSIVE ONLINE SERVICES PORTAL</p>
+                    </div>
+                </div>
+
+                <div class="header-right">
+                    <!-- Notification Bell -->
+                    <div class="notification-wrapper">
+                        <button class="nav-icon-btn" id="notificationTrigger" title="Notifications">
+                            <i class="ph ph-bell"></i>
+                            <span class="notification-badge" id="notificationBadge">4</span>
+                        </button>
+                        <!-- Notification Dropdown -->
+                        <div class="notification-dropdown" id="notificationDropdown">
+                            <div class="dropdown-header">
+                                <h3>Notifications</h3>
+                                <span class="mark-all-read" id="markAllRead">Mark all as read</span>
+                            </div>
+                            <div class="notification-list">
+                                <a href="https://tgrjc.cgg.gov.in/TGRJCWEB/" target="_blank" class="notification-card unread">
+                                    <div class="notif-icon purple-bg"><i class="ph-fill ph-graduation-cap"></i></div>
+                                    <div class="notif-content">
+                                        <p class="notif-text"><strong>TGRJC CET 2026</strong> Admissions Started 📚</p>
+                                        <span class="notif-time">Just now</span>
+                                    </div>
+                                </a>
+                                <a href="services_list.html?cat=aadhaar" class="notification-card unread">
+                                    <div class="notif-icon cyan-bg"><i class="ph-fill ph-user-focus"></i></div>
+                                    <div class="notif-content">
+                                        <p class="notif-text"><strong>Aadhaar Mandatory</strong> for Students. Scholarships & Exams.</p>
+                                        <span class="notif-time">2 hours ago</span>
+                                    </div>
+                                </a>
+                                <a href="services_list.html?cat=income_tax" class="notification-card unread">
+                                    <div class="notif-icon orange-bg"><i class="ph-fill ph-warning"></i></div>
+                                    <div class="notif-content">
+                                        <p class="notif-text"><strong>New PAN Rules</strong> From April 1, 2026 ⚠️</p>
+                                        <span class="notif-time">Today</span>
+                                    </div>
+                                </a>
+                                <a href="services_list.html?cat=land_records" class="notification-card unread">
+                                    <div class="notif-icon green-bg"><i class="ph-fill ph-map-trifold"></i></div>
+                                    <div class="notif-content">
+                                        <p class="notif-text"><strong>New "Bhu Bharati"</strong> Land System (Major Update) 🗺️</p>
+                                        <span class="notif-time">Yesterday</span>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="dropdown-footer">
+                                <a href="#">View all notifications</a>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-maroon" id="feedback-trigger" style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.3); color: white;">Feedback</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Bar (glassmorphism, overlays hero) -->
+        <nav class="maroon-nav">
+            <div class="nav-container">
+                <ul class="nav-list">
+                    <li class="active"><a href="#"><i class="ph-fill ph-house"></i> Home</a></li>
+                    <li class="has-dropdown">
+                        <a href="#" id="categories-toggle">Categories <i class="ph ph-caret-down"></i></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="services_list.html?cat=education"><i class="ph ph-graduation-cap"></i>
+                                    Education</a></li>
+                            <li><a href="services_list.html?cat=income_tax"><i class="ph ph-bank"></i> Income Tax</a>
+                            </li>
+                            <li><a href="services_list.html?cat=municipal"><i class="ph ph-buildings"></i> Municipal</a>
+                            </li>
+                            <li><a href="services_list.html?cat=land_records"><i class="ph ph-map-trifold"></i> Land
+                                    Records</a></li>
+                            <li><a href="services_list.html?cat=registrations"><i class="ph ph-stamp"></i>
+                                    Registrations</a></li>
+                            <li><a href="services_list.html?cat=aadhaar"><i class="ph ph-user-focus"></i> Aadhaar</a>
+                            </li>
+                            <li><a href="services_list.html?cat=scholarships"><i class="ph ph-student"></i>
+                                    Scholarships</a></li>
+                            <li><a href="services_list.html?cat=residentials"><i class="ph ph-house-simple"></i>
+                                    Residentials</a></li>
+                            <li><a href="services_list.html?cat=transport"><i class="ph ph-bus"></i> Transport</a></li>
+                            <li><a href="services_list.html?cat=electricity"><i class="ph ph-lightning"></i>
+                                    Electricity</a></li>
+                            <li><a href="services_list.html?cat=agriculture"><i class="ph ph-plant"></i> Agriculture</a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li><a href="#" class="support-trigger"><i class="ph ph-question"></i> Support</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- New Hero Section (Poster) with Charminar Overlay -->
+        <section class="hero-digital">
+            <div class="hero-bg-wrapper">
+                <img src="BANNER PHOTO.png" alt="" class="hero-bg-img" aria-hidden="true">
+            </div>
+            <div class="hero-overlay">
+                <div class="hero-content-box">
+                    <h2 class="hero-title">All Telangana Online<br>Services at One Place</h2>
+                    <p class="hero-subtitle">Comprehensive online services portal for the state of Telangana &mdash;
+                        easy, fast &amp; accessible.</p>
+
+                    <!-- Centered Hero Search Bar -->
+                    <div class="hero-search-container">
+                        <div class="hero-search-bar">
+                            <i class="ph ph-magnifying-glass hero-search-icon"></i>
+                            <input type="text" id="heroSearchInput"
+                                placeholder="Search for a service, scheme or department..." aria-label="Search services"
+                                autocomplete="off">
+                            <button class="hero-search-btn">Search</button>
+                        </div>
+                        <!-- Search Results Dropdown -->
+                        <div class="search-results-dropdown" id="searchResultsDropdown"></div>
+                    </div>
+
+                    <div class="hero-actions-row">
+                        <button class="btn-yellow"
+                            onclick="document.getElementById('services-grid').scrollIntoView({ behavior: 'smooth' })">VIEW
+                            ALL SERVICES</button>
+                    </div>
+
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Maroon Service Ribbon (Red below the Charminar) -->
+        <section class="service-ribbon">
+            <div class="ribbon-content">
+                <div class="ribbon-item">
+                    <i class="ph ph-shield-check"></i>
+                    <span>Secure Portal</span>
+                </div>
+                <div class="ribbon-item">
+                    <i class="ph ph-lightning"></i>
+                    <span>Fast Processing</span>
+                </div>
+                <div class="ribbon-item">
+                    <i class="ph ph-users-three"></i>
+                    <span>Citizen Centric</span>
+                </div>
+                <div class="ribbon-item">
+                    <i class="ph ph-clock-counter-clockwise"></i>
+                    <span>24/7 Availability</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Redesigned Services Modern Grid (11 Categories) -->
+        <section class="services-modern-grid" id="services-grid">
+            <!-- 1. Education & Employment -->
+            <div class="modern-service-card">
+                <div class="card-icons cyan-bg">
+                    <i class="ph ph-graduation-cap"></i>
+                </div>
+                <h3>Education & Exams</h3>
+                <p class="highlight-box">2026 results coming soon</p>
+                <button class="btn-view-service cyan-text"
+                    onclick="location.href='services_list.html?cat=education'">View Services</button>
+            </div>
+
+
+            <!-- 2. Income Tax & PAN -->
+            <div class="modern-service-card">
+                <div class="card-icons indigo-bg">
+                    <i class="ph ph-identification-card"></i>
+                </div>
+                <h3>Income Tax & PAN</h3>
+                <p>PAN Application, ITR Receipts, Refund Status</p>
+                <button class="btn-view-service indigo-text"
+                    onclick="location.href='services_list.html?cat=income_tax'">View Services</button>
+            </div>
+
+            <!-- 3. Municipal Services -->
+            <div class="modern-service-card">
+                <div class="card-icons orange-bg">
+                    <i class="ph ph-buildings"></i>
+                </div>
+                <h3>Municipal Services</h3>
+                <p>Property Tax, Birth/Death Certificates</p>
+                <button class="btn-view-service orange-text"
+                    onclick="location.href='services_list.html?cat=municipal'">View Services</button>
+            </div>
+
+            <!-- 4. Land Records & Dharani -->
+            <div class="modern-service-card">
+                <div class="card-icons green-bg">
+                    <i class="ph ph-map-trifold"></i>
+                </div>
+                <h3>Land Records</h3>
+                <p>BHU BHARATHI PORTAL</p>
+                <button class="btn-view-service green-text"
+                    onclick="location.href='services_list.html?cat=land_records'">Explore Records</button>
+            </div>
+
+            <!-- 5. Aadhaar Services -->
+            <div class="modern-service-card">
+                <div class="card-icons teal-bg">
+                    <i class="ph ph-user-focus"></i>
+                </div>
+                <h3>Aadhaar Services</h3>
+                <p>Download Aadhaar, Address Update, PVC Card</p>
+                <button class="btn-view-service teal-text"
+                    onclick="location.href='services_list.html?cat=aadhaar'">Manage Aadhaar</button>
+            </div>
+
+            <!-- 6. Scholarships & e-PASS -->
+            <div class="modern-service-card">
+                <div class="card-icons amber-bg">
+                    <i class="ph ph-student"></i>
+                </div>
+                <h3>Scholarships</h3>
+                <p>TG e-PASS, NSP, Fee Reimbursements</p>
+                <button class="btn-view-service amber-text"
+                    onclick="location.href='services_list.html?cat=scholarships'">View Schemes</button>
+            </div>
+
+            <!-- 7. Govt. Residentials -->
+            <div class="modern-service-card">
+                <div class="card-icons rose-bg">
+                    <i class="ph ph-house-simple"></i>
+                </div>
+                <h3>Govt Residentials</h3>
+                <p>TMREIS, TGWR, MJP BC/SC/ST Hostels</p>
+                <button class="btn-view-service rose-text"
+                    onclick="location.href='services_list.html?cat=residentials'">Admission Portal</button>
+            </div>
+
+            <!-- 8. Transport & Travel -->
+            <div class="modern-service-card">
+                <div class="card-icons blue-bg">
+                    <i class="ph ph-car"></i>
+                </div>
+                <h3>Transport & RTC</h3>
+                <p>Bus Pass, E-Tickets, IRCTC Booking</p>
+                <button class="btn-view-service blue-text"
+                    onclick="location.href='services_list.html?cat=transport'">View Services</button>
+            </div>
+
+            <!-- 9. Registrations & Stamps -->
+            <div class="modern-service-card">
+                <div class="card-icons red-bg">
+                    <i class="ph ph-stamp"></i>
+                </div>
+                <h3>Registrations & Stamps</h3>
+                <p>Property & Marriage, Society & Firm, Chit Funds</p>
+                <button class="btn-view-service red-text"
+                    onclick="location.href='services_list.html?cat=registrations'">View Department</button>
+            </div>
+
+            <!-- 10. Electricity & Bills -->
+            <div class="modern-service-card">
+                <div class="card-icons yellow-bg">
+                    <i class="ph ph-lightning"></i>
+                </div>
+                <h3>Electricity & Bills</h3>
+                <p>TGSPDCL, TGNPDCL, Water Bills</p>
+                <button class="btn-view-service yellow-text"
+                    onclick="location.href='services_list.html?cat=electricity'">Pay Bills</button>
+            </div>
+
+            <!-- 11. Agriculture & Farmer -->
+            <div class="modern-service-card">
+                <div class="card-icons dark-green-bg">
+                    <i class="ph ph-plant"></i>
+                </div>
+                <h3>Agriculture</h3>
+                <p>Rythu Bandhu, Rythu Bharosa, Crop Insurance</p>
+                <button class="btn-view-service dark-green-text"
+                    onclick="location.href='services_list.html?cat=agriculture'">Farmer Services</button>
+            </div>
+
+            <!-- 12. Tourism -->
+            <div class="modern-service-card">
+                <div class="card-icons emerald-bg">
+                    <i class="ph ph-map-pin"></i>
+                </div>
+                <h3>Tourism</h3>
+                <p>Heritage Sites, Eco-Tourism, Hotels & Booking</p>
+                <button class="btn-view-service emerald-text"
+                    onclick="window.open('https://tourism.telangana.gov.in/page/history-culture', '_blank')">Explore
+                    TG</button>
+            </div>
+        </section>
+
+        <!-- News & Press Releases 3-Column Section -->
+        <section class="news-layout">
+            <!-- Left Column: What's New & Quick Links -->
+            <aside class="news-left">
+                <!-- Recently Accessed Services (Local Storage) -->
+                <div id="recent-activity-card" class="whats-new-card"
+                    style="display: none; background: linear-gradient(135deg, #fdfcfb 0%, #e2d1c3 100%); border: 1px solid #dcdde1; margin-bottom: 2rem;">
+                    <h3
+                        style="color: #7a0000; border-bottom: 2px solid #7a0000; padding-bottom: 8px; margin-bottom: 15px;">
+                        <i class="ph-bold ph-clock-counter-clockwise"></i> Recently Accessed
+                    </h3>
+                    <ul id="activity-list" class="quick-links-list" style="margin-bottom: 0;">
+                        <!-- Dynamically populated -->
+                    </ul>
+                </div>
+
+                <!-- Weather & Alerts Widget (Live) -->
+                <div style="margin-bottom: 2.5rem;">
+                    <a class="weatherwidget-io" href="https://forecast7.com/en/17d3978d49/hyderabad/"
+                        data-label_1="HYDERABAD" data-label_2="WEATHER" data-theme="dark"
+                        style="border-radius: 12px; display: block; overflow: hidden; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);">HYDERABAD
+                        WEATHER</a>
+                    <script>
+                        !function (d, s, id) { var js, fjs = d.getElementsByTagName(s)[0]; if (!d.getElementById(id)) { js = d.createElement(s); js.id = id; js.src = 'https://weatherwidget.io/js/widget.min.js'; fjs.parentNode.insertBefore(js, fjs); } }(document, 'script', 'weatherwidget-io-js');
+                    </script>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="quick-links-card">
+                    <h3>Quick Links</h3>
+                    <ul class="quick-links-list">
+                        <li><a href="https://www.telangana.gov.in/about/history/" target="_blank">History of
+                                Telangana</a></li>
+                        <li><a href="https://www.telangana.gov.in/about/language-culture/" target="_blank">Language &
+                                Culture</a></li>
+                        <li><a href="https://www.telangana.gov.in/news/" target="_blank">Press Releases</a></li>
+                    </ul>
+                </div>
+            </aside>
+
+            <!-- Center Column: News Feed -->
+            <main class="news-center">
+                <h2 class="column-title">News & Press Releases</h2>
+
+                <!-- Article 1 (Latest - TGBIE) -->
+                <article class="news-article">
+                    <img src="TGBIE_LOGO_WHITE.jpg" alt="TGBIE Logo" class="news-image"
+                        style="object-fit: contain; padding: 1rem; background: white;">
+                    <div class="news-content">
+                        <h4>Telangana junior colleges to reopen on June 1</h4>
+                        <p class="news-snippet">The state government has announced that all junior colleges across
+                            Telangana will officially reopen for the academic year. Students and faculty are advised to
+                            prepare for the commencement of classes in a safe and structured environment.</p>
+                    </div>
+                </article>
+
+                <!-- Article 2 (Anganwadi) -->
+                <article class="news-article">
+                    <img src="anganwadi.jpeg" alt="Anganwadi Breakfast Scheme" class="news-image">
+                    <div class="news-content">
+                        <h4>Telangana CM launches breakfast scheme for children in Anganwadi centres</h4>
+                        <p class="news-snippet">The Chief Minister inaugurated a state-wide breakfast scheme aimed at
+                            providing nutritious morning meals to children enrolled in Anganwadi centers, boosting early
+                            childhood health, development, and attendance.</p>
+                    </div>
+                </article>
+
+
+            </main>
+
+            <!-- Right Column: Relief Fund & Ad -->
+            <aside class="news-right">
+                <!-- CM Relief Fund Card -->
+                <div class="cm-relief-fund">
+                    <div class="cm-relief-icon">
+                        <i class="ph-fill ph-hands-praying"></i>
+                    </div>
+                    <h3>Chief Minister Relief Fund</h3>
+                    <p>The Chief Minister Relief Fund is intended to extend a helping hand to the poorest of the poor
+                        who are in distress.</p>
+                    <a href="https://www.telangana.gov.in/cm-relief-fund/" target="_blank" class="btn-green">Donate
+                        Now</a>
+                </div>
+
+
+            </aside>
+        </section>
+        <!-- E-Papers & News Portals -->
+        <section class="epaper-section container">
+            <h2 class="section-title" style="margin-bottom: 2rem; padding-left: 1.5rem;">E-Papers & News Portals</h2>
+            <div class="epaper-grid">
+                <a href="https://www.eenadu.net" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-newspaper"></i></div>
+                    <span>Eenadu</span>
+                </a>
+                <a href="https://www.sakshi.com" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-newspaper"></i></div>
+                    <span>Sakshi</span>
+                </a>
+                <a href="https://www.ntnews.com" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-newspaper"></i></div>
+                    <span>Namasthe Telangana</span>
+                </a>
+                <a href="https://www.thehindu.com/" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-article"></i></div>
+                    <span>The Hindu</span>
+                </a>
+                <a href="https://www.deccanchronicle.com/" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-article"></i></div>
+                    <span>Deccan Chronicle</span>
+                </a>
+                <a href="https://timesofindia.indiatimes.com/" target="_blank" class="epaper-card">
+                    <div class="epaper-icon"><i class="ph-fill ph-article"></i></div>
+                    <span>Times of India</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- New Professional Footer -->
+        <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo (2).png" alt="" class="footer-logo"
+                        style="height: 4rem; width: auto; margin-bottom: 1.5rem; opacity: 0.9;">
+                    <h2>TG Gateway</h2>
+                    <p>The official digital gateway to government services of Telangana. Built for efficiency,
+                        transparency, and citizen-first delivery.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Department links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://chfw.telangana.gov.in/" target="_blank">Health & Family Welfare</a></li>
+                        <li><a href="https://schooledu.telangana.gov.in/SCHOOLEDUCATION/" target="_blank">School
+                                Education</a></li>
+                        <li><a href="https://ccla.telangana.gov.in/" target="_blank">Revenue Department</a></li>
+                        <li><a href="https://transport.telangana.gov.in/" target="_blank">Transport Authority</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="services_list.html?cat=land_records">Land Records Retrieval</a></li>
+                        <li><a href="services_list.html?cat=electricity">Bill Payments</a></li>
+                        <li><a href="services_list.html?cat=residentials">Welfare Applications</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Help & Support</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" class="support-trigger"><i class="ph ph-headphones"></i> Help Desk</a></li>
+                        <li><a href="#" id="faq-trigger"><i class="ph ph-info"></i> FAQs</a></li>
+                        <li><a href="#" class="support-trigger"><i class="ph ph-envelope-simple"></i>
+                                tggateway7@gmail.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a> |
+                    <a href="#">Terms of Service</a> |
+                    <a href="#">Accessibility</a>
+                </div>
+            </div>
+        </footer>
+    </div>
+    <!-- Support Modal -->
+    <div class="support-modal-overlay" id="supportModal">
+        <div class="support-modal">
+            <span class="support-close" id="closeSupport">&times;</span>
+            <div class="support-icon-large">
+                <i class="ph-fill ph-headset"></i>
+            </div>
+            <h2>Help & Support</h2>
+            <p>Have questions or need assistance with government services? Our support team is here to help you.</p>
+
+            <div class="support-email-box">
+                <span id="supportEmail">tggateway7@gmail.com</span>
+                <button class="btn-copy-email" id="copyEmailBtn">Copy Email</button>
+            </div>
+
+            <div class="support-footer-note">
+                <p>Support Hours: Mon - Sat (10:00 AM - 6:00 PM)</p>
+                <p style="margin-top: 5px; font-weight: 600;">TG Gateway Citizen Care</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- FAQ Modal -->
+    <div class="support-modal-overlay" id="faqModal">
+        <div class="support-modal" style="max-width: 600px; text-align: left; padding: 2.5rem;">
+            <span class="support-close" id="closeFaq">&times;</span>
+            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 2rem;">
+                <div class="support-icon-large" style="margin: 0; width: 50px; height: 50px; font-size: 1.5rem;">
+                    <i class="ph-fill ph-info"></i>
+                </div>
+                <h2 style="margin: 0;">Frequently Asked Questions</h2>
+            </div>
+
+            <div class="faq-list">
+                <div
+                    style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--clr-border);">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">How do I track my
+                        service application?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">You can track your application
+                        status directly through the respective department's official portal. Search for the tracking
+                        service using our central search bar, or navigate to the relevant category.</p>
+                </div>
+                <div
+                    style="margin-bottom: 1.25rem; padding-bottom: 1.25rem; border-bottom: 1px solid var(--clr-border);">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">Is TG Sahayak a real
+                        person?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">No, TG Sahayak is an AI-powered
+                        conversational assistant designed to quickly read your requests and guide you directly to the
+                        correct government service links 24/7 without making you hunt through menus.</p>
+                </div>
+                <div style="margin-bottom: 1.25rem;">
+                    <h4 style="color: var(--txt-main); margin-bottom: 0.5rem; font-size: 1.1rem;">Can I pay my bills
+                        securely here?</h4>
+                    <p style="color: #475569; font-size: 0.95rem; line-height: 1.5;">Yes! We provide immediate, verified
+                        links to the official payment gateways for Electricity (TGSPDCL/TGNPDCL), Water, and Municipal
+                        Property Taxes. Always verify the URL begins with `.gov.in` before payment.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Feedback Modal -->
+    <div class="feedback-modal-overlay" id="feedbackModal">
+        <div class="feedback-modal">
+            <span class="support-close" id="closeFeedback">&times;</span>
+
+            <div id="feedbackFormContent">
+                <h2 style="margin-bottom: 0.5rem;">Your Feedback Matters</h2>
+                <p>Help us improve TG Gateway for the citizens of Telangana.</p>
+
+                <div class="sentiment-picker">
+                    <span class="sentiment-emoji" data-sentiment="poor" title="Dissatisfied">😞</span>
+                    <span class="sentiment-emoji" data-sentiment="neutral" title="Neutral">😐</span>
+                    <span class="sentiment-emoji" data-sentiment="excellent" title="Satisfied">😃</span>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Category</label>
+                    <select class="feedback-select" id="feedbackCategory">
+                        <option value="suggestion">General Suggestion</option>
+                        <option value="bug">Report a Bug</option>
+                        <option value="praise">Praise / Compliment</option>
+                        <option value="service">Service Issue</option>
+                    </select>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Your Message</label>
+                    <textarea class="feedback-textarea" id="feedbackMessage"
+                        placeholder="Tell us what's on your mind..."></textarea>
+                </div>
+
+                <div class="feedback-form-group">
+                    <label>Email (Optional)</label>
+                    <input type="email" class="feedback-input" id="feedbackEmail" placeholder="your@email.com">
+                </div>
+
+                <button class="btn-submit-feedback" id="submitFeedbackBtn">Submit Feedback</button>
+            </div>
+
+            <!-- Success State -->
+            <div class="feedback-success" id="feedbackSuccess">
+                <div class="success-icon">
+                    <i class="ph-fill ph-check-circle"></i>
+                </div>
+                <h2>Thank You!</h2>
+                <p>Your feedback has been submitted successfully. We appreciate your contribution to making TG Gateway
+                    better.</p>
+                <button class="btn-maroon" style="margin-top: 1.5rem;"
+                    onclick="document.getElementById('feedbackModal').classList.remove('active')">Close</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+    <!-- TG Sahayak Chatbot -->
+    <div class="chatbot-container" id="chatbotContainer">
+        <!-- Floating Action Button -->
+        <button class="chatbot-fab" id="chatbotToggle" aria-label="Open Chat Assistant">
+            <i class="ph-fill ph-chat-circle-dots"></i>
+            <span class="fab-label">TG Sahayak</span>
+        </button>
+
+        <!-- Chat Window -->
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <img src="logo (2).png" alt="Sahayak Logo">
+                        <span class="status-indicator"></span>
+                    </div>
+                    <div class="chatbot-title-box">
+                        <h3>TG Sahayak</h3>
+                        <p>Digital Assistant • Online</p>
+                    </div>
+                </div>
+                <button class="chatbot-close" id="closeChatbot">
+                    <i class="ph ph-x"></i>
+                </button>
+            </div>
+
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Messages will be injected here -->
+            </div>
+
+            <div class="chatbot-input-area">
+                <div class="chatbot-input-wrapper">
+                    <input type="text" id="chatbotInput" placeholder="How can I help you today?" autocomplete="off">
+                    <button id="sendChatbotMsg" class="chatbot-send-btn">
+                        <i class="ph-fill ph-paper-plane-tilt"></i>
+                    </button>
+                </div>
+                <div class="chatbot-footer-links">
+                    <p>Powered by TG Gateway Support</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

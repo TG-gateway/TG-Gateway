@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notifications | TG Gateway</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container" style="max-width: 800px;">
+        <!-- Header Section -->
+        <header class="header-compact">
+            <a href="index.html" class="back-btn" aria-label="Go Back">
+                <i class="ph ph-arrow-left"></i>
+            </a>
+            <h2 style="color: var(--clr-primary);">Notifications</h2>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="notifications-list">
+                
+                <!-- Notification 1 -->
+                <article class="notification-card unread" style="animation-delay: 0.1s;">
+                    <div class="notification-meta">
+                        <span class="notification-tag important">Important</span>
+                        <time datetime="2026-03-27">Just now</time>
+                    </div>
+                    <div class="notification-content">
+                        <h3>Rythu Bandhu Status Updated</h3>
+                        <p>The latest installment for the Yasangi season has been released. Check your bank account status online.</p>
+                    </div>
+                </article>
+
+                <!-- Notification 2 -->
+                <article class="notification-card unread" style="animation-delay: 0.2s;">
+                    <div class="notification-meta">
+                        <span class="notification-tag update">Update</span>
+                        <time datetime="2026-03-26">2 hours ago</time>
+                    </div>
+                    <div class="notification-content">
+                        <h3>New Light Layout for TG Gateway</h3>
+                        <p>Welcome to the new TG Gateway light theme. Navigation is now simpler.</p>
+                    </div>
+                </article>
+
+                <!-- Notification 3 -->
+                <article class="notification-card" style="animation-delay: 0.3s;">
+                    <div class="notification-meta">
+                        <span class="notification-tag">Service</span>
+                        <time datetime="2026-03-25">1 day ago</time>
+                    </div>
+                    <div class="notification-content">
+                        <h3>Dharani Portal Maintenance</h3>
+                        <p>The Dharani portal will undergo scheduled maintenance this Sunday between 2 AM and 5 AM. Services will be temporarily unavailable.</p>
+                    </div>
+                </article>
+
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

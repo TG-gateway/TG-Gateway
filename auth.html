@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - TG Gateway</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-maroon: #800000;
+            --secondary-blue: #003366;
+            --gold-accent: #ffd700;
+            --light-bg: #f8f9fa;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--light-bg);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .auth-container {
+            width: 900px;
+            max-width: 95%;
+            height: 600px;
+            background: white;
+            border-radius: 20px;
+            display: flex;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+            position: relative;
+        }
+
+        /* Split View Left: Sidebar */
+        .auth-sidebar {
+            flex: 1;
+            background: linear-gradient(135deg, var(--primary-maroon), var(--secondary-blue));
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px;
+            color: white;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .auth-sidebar .logo-circle {
+            width: 80px;
+            height: 80px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 2rem;
+            color: var(--primary-maroon);
+            margin-bottom: 24px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+
+        .auth-sidebar h2 {
+            font-size: 1.8rem;
+            margin-bottom: 16px;
+        }
+
+        .auth-sidebar p {
+            font-size: 0.95rem;
+            opacity: 0.9;
+            line-height: 1.6;
+        }
+
+        /* Split View Right: Forms */
+        .auth-content {
+            flex: 1.2;
+            padding: 60px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            position: relative;
+        }
+
+        .auth-form-wrapper {
+            width: 100%;
+        }
+
+        .auth-header {
+            margin-bottom: 32px;
+        }
+
+        .auth-header h1 {
+            font-size: 2rem;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .auth-header p {
+            color: #666;
+            margin: 0;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+            font-size: 0.9rem;
+            color: #444;
+        }
+
+        .input-wrapper {
+            position: relative;
+        }
+
+        .input-wrapper i {
+            position: absolute;
+            left: 16px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: #999;
+            font-size: 1.2rem;
+        }
+
+        .input-wrapper input {
+            width: 100%;
+            padding: 14px 16px 14px 48px;
+            border: 2px solid #eee;
+            border-radius: 12px;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            box-sizing: border-box;
+        }
+
+        .input-wrapper input:focus {
+            border-color: var(--primary-maroon);
+            outline: none;
+            background: #fffafa;
+        }
+
+        .btn-auth {
+            width: 100%;
+            padding: 16px;
+            background: var(--primary-maroon);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: transform 0.2s ease, background 0.2s ease;
+            margin-top: 10px;
+        }
+
+        .btn-auth:hover {
+            background: #6a0000;
+            transform: translateY(-2px);
+        }
+
+        .btn-auth:active {
+            transform: translateY(0);
+        }
+
+        .auth-switch {
+            margin-top: 24px;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .auth-switch span {
+            color: var(--primary-maroon);
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        /* Error/Success Messages */
+        .message-box {
+            margin-top: 16px;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 0.85rem;
+            display: none;
+        }
+
+        .message-box.error {
+            background: #fee2e2;
+            color: #dc2626;
+            border: 1px solid #fecaca;
+        }
+
+        .message-box.success {
+            background: #dcfce7;
+            color: #16a34a;
+            border: 1px solid #bbf7d0;
+        }
+
+        /* Toggle State */
+        #register-form {
+            display: none;
+        }
+
+        .back-home {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            color: #999;
+            text-decoration: none;
+            font-size: 0.85rem;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+
+        .back-home:hover {
+            color: var(--primary-maroon);
+        }
+    </style>
+</head>
+<body>
+    <div class="auth-container">
+        <a href="index.html" class="back-home">
+            <i class="ph ph-arrow-left"></i> Back to Dashboard
+        </a>
+
+        <div class="auth-sidebar">
+            <div class="logo-circle">TG</div>
+            <h2>Telangana Gateway</h2>
+            <p>Access all digital government services of Telangana state in one secure location.</p>
+        </div>
+
+        <div class="auth-content">
+            <!-- Login Form -->
+            <div id="login-form" class="auth-form-wrapper">
+                <div class="auth-header">
+                    <h1>Welcome Back</h1>
+                    <p>Log in to access your dashboard.</p>
+                </div>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <label for="login-username">Username</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-user"></i>
+                            <input type="text" id="login-username" placeholder="Enter your username" required autocomplete="username">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-lock"></i>
+                            <input type="password" id="login-password" placeholder="••••••••" required autocomplete="current-password">
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-auth">Login</button>
+                    <div id="login-message" class="message-box"></div>
+                    <div class="auth-switch">
+                        Don't have an account? <span onclick="toggleAuth('register')">Register here</span>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Register Form -->
+            <div id="register-form" class="auth-form-wrapper">
+                <div class="auth-header">
+                    <h1>Create Account</h1>
+                    <p>Join the TG Gateway for a better experience.</p>
+                </div>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <label for="reg-username">Username</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-user-plus"></i>
+                            <input type="text" id="reg-username" placeholder="Choose a username" required autocomplete="username">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-password">Password</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-lock-key"></i>
+                            <input type="password" id="reg-password" placeholder="Choose a secure password" required autocomplete="new-password">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="reg-confirm-password">Confirm Password</label>
+                        <div class="input-wrapper">
+                            <i class="ph ph-shield-check"></i>
+                            <input type="password" id="reg-confirm-password" placeholder="Repeat your password" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-auth">Create Account</button>
+                    <div id="reg-message" class="message-box"></div>
+                    <div class="auth-switch">
+                        Already have an account? <span onclick="toggleAuth('login')">Login here</span>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        function toggleAuth(type) {
+            const loginSection = document.getElementById('login-form');
+            const registerSection = document.getElementById('register-form');
+            if (type === 'register') {
+                loginSection.style.display = 'none';
+                registerSection.style.display = 'block';
+                document.title = 'Register - TG Gateway';
+            } else {
+                loginSection.style.display = 'block';
+                registerSection.style.display = 'none';
+                document.title = 'Login - TG Gateway';
+            }
+        }
+    </script>
+</body>
+</html>

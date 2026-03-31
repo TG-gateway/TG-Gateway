@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1774792895244",
+    "username": "jondoe",
+    "password": "$2b$10$iiMYGURXt3d.lhbzUV3eMO3IbGEj3j4patMMywTQH/gAZxgpbHJli",
+    "createdAt": "2026-03-29T14:01:35.244Z",
+    "activity": [
+      "a4",
+      "e2"
+    ]
+  },
+  {
+    "id": "1774795691424",
+    "username": "Vishnuteja",
+    "password": "$2b$10$JRJKqtJCIUjRLxJdl0BTE.kPyoBgPybhN58EJT6e6u/dOWGk87n9e",
+    "createdAt": "2026-03-29T14:48:11.424Z",
+    "activity": [
+      "i1",
+      "i4",
+      "i2",
+      "e1"
+    ]
+  },
+  {
+    "id": "1774801581156",
+    "username": "testuser",
+    "password": "$2b$10$fKL0BQWiO9xjxjL7jZ5rluHSVXcvT19kHutoqxtVB3lbpPvXnFBl.",
+    "createdAt": "2026-03-29T16:26:21.156Z",
+    "activity": [
+      "i1"
+    ]
+  },
+  {
+    "id": "1774802008014",
+    "username": "fixuser",
+    "password": "$2b$10$AO8Rc6a7y7Lqqul/zFQjnOEuBs4/iaDPmc88U.ta10heHL720bxtC",
+    "createdAt": "2026-03-29T16:33:28.014Z",
+    "activity": [
+      "a1"
+    ]
+  }
+]
